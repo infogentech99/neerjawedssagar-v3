@@ -16,7 +16,7 @@ export const metadata= {
 
   openGraph: {
     title: "Neerja & Sagar",
-    description: "Join as they begin their forever.1 Feb 2027",
+    description: "Join as they begin their forever. 1 Feb 2027",
     url: "https://neerjawedssagar.vercel.app/",
     siteName: "InviteArc",
     images: [
