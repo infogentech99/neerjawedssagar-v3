@@ -16,7 +16,7 @@ export const metadata= {
 
   openGraph: {
     title: "Neerja & Sagar",
-    description: "Join as they begin their forever. 31 Jan, 1 & 2 Feb 2027",
+    description: "Join as they begin their forever.1 Feb 2027",
     url: "https://neerjawedssagar.vercel.app/",
     siteName: "InviteArc",
     images: [
@@ -34,7 +34,7 @@ export const metadata= {
   twitter: {
     card: "summary_large_image",
     title: "Neerja & Sagar",
-    description: "Join as they begin their forever. 31 Jan, 1 & 2 Feb 2027",
+    description: "Join as they begin their forever. 1 Feb 2027",
     images: ["/og.jpg"],
   },
 
