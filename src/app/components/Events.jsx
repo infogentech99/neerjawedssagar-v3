@@ -51,7 +51,7 @@ export default function Events() {
         </h2>
 
 {/* Bhajan Sandhya */}
-  <div className="flex flex-col items-center justify-center">
+  {/* <div className="flex flex-col items-center justify-center">
           <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/bhajan_bg.webp')] bg-cover bg-no-repeat  border-5 rounded-xl border-[#C39F59] mt-8 md:w-150">
            
            
@@ -113,7 +113,7 @@ export default function Events() {
               />
             </Reveal>
           </div>
-        </div>
+        </div> */}
 
 
 
@@ -278,7 +278,7 @@ export default function Events() {
         </div>
 
         {/* Wedding Ceremony */}
-        <div className="flex flex-col items-center justify-center">
+        {/* <div className="flex flex-col items-center justify-center">
           <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/wedding_bg.webp')] bg-cover bg-no-repeat  border-5 rounded-xl border-[#C39F59] mt-8 md:w-150">
             <Reveal from="top" className="w-full">
               <img
@@ -329,7 +329,7 @@ export default function Events() {
               />
             </Reveal>
           </div>
-        </div>
+        </div> */}
 
         {/* Wedding Reception */}
         {/* <div className="flex flex-col items-center justify-center">
