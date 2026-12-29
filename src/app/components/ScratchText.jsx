@@ -375,7 +375,7 @@ ctx.fillText(
           textShadow: "0 1px 6px rgba(255,215,0,.35)",
         }}
       >
-        2<sup className="text-[16px] pr-2">nd</sup> February
+       1<sup className="text-[16px] pr-2">st</sup> February
       </div>
 
       {/* Scratch Canvas */}
